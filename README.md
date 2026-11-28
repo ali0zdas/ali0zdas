@@ -2,7 +2,6 @@
 
 <!-- HEADER BANNER: Custom ASCII Terminal SVG -->
 <img src="./assets/hero-ascii.svg" width="100%" alt="Ali Ozdas — Computer Engineer | Full-Stack Systems | Applied AI | Open-Source First" />
-
 <br/><br/>
 <!-- SOCIAL BADGES -->
 <p align="center">
