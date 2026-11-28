@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="1200" height="356" viewBox="0 0 1200 356"
+     width="1200" height="380" viewBox="0 0 1200 380"
      role="img" aria-labelledby="title desc">
   <title id="title">ali@kali:~ — Ali Ozdas ASCII Terminal Banner</title>
   <desc id="desc">Terminal-styled ASCII art banner for Ali Ozdas in ANSI Shadow style: Computer Engineer, Full-Stack Systems, Applied AI, Open-Source First.</desc>
@@ -21,8 +21,8 @@
   </defs>
 
   <!-- Terminal Window Frame -->
-  <rect width="1200" height="356" rx="16" fill="url(#bgGrad)" stroke="#292e42" stroke-width="1.5"/>
-  <rect width="1200" height="356" rx="16" fill="url(#scanlines)"/>
+  <rect width="1200" height="380" rx="16" fill="url(#bgGrad)" stroke="#292e42" stroke-width="1.5"/>
+  <rect width="1200" height="380" rx="16" fill="url(#scanlines)"/>
 
   <!-- Title Bar -->
   <path d="M0 16 Q0 0 16 0 L1184 0 Q1200 0 1200 16 L1200 42 L0 42 Z" fill="#161b22"/>
@@ -47,7 +47,7 @@
   </g>
 
   <!-- ASCII Art Block: Ali Ozdas (Exact 67-char rows, left-anchored at x=194) -->
-  <g transform="translate(194, 108)" style="white-space: pre;" font-family="Consolas, 'Courier New', monospace" font-size="22" font-weight="700" fill="url(#asciiGrad)" text-anchor="start">
+  <g transform="translate(194, 132)" style="white-space: pre;" font-family="Consolas, 'Courier New', monospace" font-size="22" font-weight="700" fill="url(#asciiGrad)" text-anchor="start">
     <text x="0" y="0">&#160;█████╗&#160;&#160;██╗&#160;██╗&#160;&#160;&#160;&#160;&#160;&#160;&#160;██████╗&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;██╗&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
     <text x="0" y="22">██╔══██╗&#160;██║&#160;╚═╝&#160;&#160;&#160;&#160;&#160;&#160;██╔═══██╗&#160;███████╗&#160;&#160;&#160;&#160;&#160;&#160;██║&#160;&#160;█████╗&#160;&#160;███████╗</text>
     <text x="0" y="44">██║&#160;&#160;██║&#160;██║&#160;██╗&#160;&#160;&#160;&#160;&#160;&#160;██║&#160;&#160;&#160;██║&#160;╚══███╔╝&#160;&#160;██████║&#160;&#160;╚═══██╗&#160;██╔════╝</text>
@@ -58,9 +58,9 @@
   </g>
 
   <!-- Divider & Bottom Tagline + Cursor -->
-  <line x1="56" y1="268" x2="1144" y2="268" stroke="#292e42" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="56" y1="292" x2="1144" y2="292" stroke="#292e42" stroke-width="1" stroke-dasharray="4 4"/>
 
-  <g transform="translate(56, 300)" font-family="Consolas, 'Courier New', monospace">
+  <g transform="translate(56, 324)" font-family="Consolas, 'Courier New', monospace">
     <text x="0" y="0" font-size="17" font-weight="800" fill="#22d3ee">»</text>
     <text x="22" y="0" font-size="17" font-weight="800" fill="#e2e8f0" stroke="#e2e8f0" stroke-width="0.35" style="paint-order: stroke fill;">Computer Engineer  |  Full-Stack Systems  |  Applied AI  |  Open-Source First</text>
 
