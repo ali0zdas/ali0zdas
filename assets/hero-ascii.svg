@@ -5,10 +5,18 @@
   <desc id="desc">Terminal-styled ASCII art banner for Ali Ozdas in ANSI Shadow style: Computer Engineer, Full-Stack Systems, Applied AI, Open-Source First.</desc>
 
   <defs>
-    <!-- Deeper Terminal Green to White Gradient (for Ali Ozdas only) -->
+    <!-- Deeper Terminal Green to White Gradient with full-width sheen sweep -->
     <linearGradient id="asciiGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#16a34a"/>
-      <stop offset="50%" stop-color="#4ade80"/>
+      <stop offset="0%" stop-color="#4ade80">
+        <animate attributeName="offset" values="-0.2;0.8;-0.2" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="15%" stop-color="#ffffff">
+        <animate attributeName="offset" values="0.0;1.0;0.0" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="30%" stop-color="#86efac">
+        <animate attributeName="offset" values="0.2;1.2;0.2" dur="6s" repeatCount="indefinite"/>
+      </stop>
       <stop offset="100%" stop-color="#f8fafc"/>
     </linearGradient>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -33,9 +41,17 @@
   <circle cx="48" cy="21" r="6.5" fill="#e0af68"/>
   <circle cx="70" cy="21" r="6.5" fill="#9ece6a"/>
 
-  <!-- Title Bar Labels -->
+  <!-- Title Bar Labels & Online Pulse -->
   <text x="600" y="26" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="600" fill="#787c99">ali@kali: ~ — zsh</text>
-  <text x="1152" y="26" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#565f89">utf-8 · tty1</text>
+  <text x="1084" y="26" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#565f89">utf-8 · tty1</text>
+  <circle cx="1102" cy="21" r="4" fill="none" stroke="#22c55e" stroke-width="1.2">
+    <animate attributeName="r" values="4;9;4" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.6;0;0.6" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1102" cy="21" r="4" fill="#22c55e">
+    <animate attributeName="opacity" values="1;0.45;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1114" y="25" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="600" fill="#22c55e">online</text>
 
   <!-- Top Prompt -->
   <g transform="translate(56, 74)" font-family="Consolas, 'Courier New', monospace" font-size="16">
