@@ -5,9 +5,6 @@
 <br/><br/>
 <!-- SOCIAL BADGES -->
 <p align="center">
-  <a href="https://linkedin.com/in/aliozdas" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
   <a href="https://github.com/ali0zdas" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
