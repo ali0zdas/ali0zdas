@@ -1,7 +1,9 @@
 <div align="center">
 
-<!-- HEADER BANNER: Capsule Render Wave Effect -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,20,30&height=220&section=header&text=%20%20⚡Ali%20Ozdas%20&fontSize=62&fontAlignY=38&fontFamily=Fira%20Code,monospace&stroke=61afef&strokeWidth=1.5&desc=Computer%20Engineer%20%7C%20Full-Stack%20Systems%20%7C%20Applied%20AI%20%7C%20Open-Source%20First&descSize=16&descAlignY=62&descAlign=50&theme=tokyonight" width="100%" alt="Header" />
+<!-- HEADER BANNER: Custom ASCII Terminal SVG -->
+<img src="./assets/hero-ascii.svg" width="100%" alt="Ali Ozdas — Computer Engineer | Full-Stack Systems | Applied AI | Open-Source First" />
+
+<br/><br/>
 <!-- SOCIAL BADGES -->
 <p align="center">
   <a href="https://linkedin.com/in/aliozdas" target="_blank">
