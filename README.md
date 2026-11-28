@@ -68,20 +68,6 @@ ali@kali:~$ whoami
   </a>
 </p>
 
-<details>
-<summary><b>📂 Detailed Tech Matrix (Click to expand)</b></summary>
-<br/>
-
-| Domain | Tools & Technologies |
-|:---|:---|
-| **Core & Languages** | TypeScript, JavaScript, Go, Python, SQL |
-| **Backend & Distributed** | Node.js, Express, REST/GraphQL APIs, Microservices, Redis Caching, WebSockets |
-| **Databases & Storage** | PostgreSQL, MongoDB, Redis, Prisma / Drizzle ORM |
-| **Infrastructure & Cloud** | Docker, Git & GitHub Actions CI/CD, Linux, AWS, Vercel |
-| **Frontend & UI** | React, Next.js, Tailwind CSS, TanStack Query, State Management |
-
-</details>
-
 </div>
 
 ---
@@ -110,6 +96,3 @@ ali@kali:~$ whoami
 <div align="center">
   <img src="https://raw.githubusercontent.com/ali0zdas/ali0zdas/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake Animation" />
 </div>
-
-<!-- Footer wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,20,30&height=100&section=footer&theme=tokyonight" width="100%" />
