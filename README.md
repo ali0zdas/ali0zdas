@@ -76,11 +76,11 @@ ali@kali:~$ whoami
     <tr>
       <!-- Sol Taraf: Streak Stats (19 Günlük Seri) -->
       <td width="50%" align="center" valign="middle">
-        <img src="https://streak-stats.demolab.com?user=ali0zdas&theme=tokyonight&hide_border=true&stroke=61afef&background=00000000&ring=61afef&fire=e06c75&currStreakLabel=61afef&v=5" width="100%" alt="Streak Stats" />
+        <img src="https://streak-stats.demolab.com?user=ali0zdas&theme=tokyonight&hide_border=true&stroke=61afef&background=00000000&ring=61afef&fire=e06c75&currStreakLabel=61afef&v=6" width="100%" alt="Streak Stats" />
       </td>
       <!-- Sağ Taraf: All-Time Stats (304 Contributions) -->
       <td width="50%" align="center" valign="middle">
-        <img src="https://github-stats-extended.vercel.app/api?username=ali0zdas&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&hide=issues,prs,contribs&include_all_commits=true&count_private=true&show=contributions&title_color=61afef&text_color=abb2bf&icon_color=e5c07b&bg_color=00000000&v=5" width="100%" alt="GitHub Stats" />
+        <img src="https://github-stats-extended.vercel.app/api?username=ali0zdas&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&hide=issues,prs,contribs&include_all_commits=true&count_private=true&show=contributions&title_color=61afef&text_color=abb2bf&icon_color=e5c07b&bg_color=00000000&v=6" width="100%" alt="GitHub Stats" />
       </td>
     </tr>
   </table>
