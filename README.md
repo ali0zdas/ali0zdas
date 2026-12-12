@@ -53,12 +53,12 @@ ali@kali:~$ whoami
 </table>
 
 ---
-
-### 🛠️ Tech Stack & Ecosystem
+<!--
+ ### 🛠️ Tech Stack & Ecosystem
 
 <div align="center">
 
-<!-- Modern Skill Icons -->
+
 <p>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=typescript,javascript,react,nextjs,tailwind,nodejs,express,python,go,postgres,mongodb,redis,docker,git,linux,postman&perline=8&theme=dark" alt="Tech Stack" />
@@ -66,9 +66,9 @@ ali@kali:~$ whoami
 </p>
 
 </div>
-
----
-
+ 
+---  
+-->
 ### 📊 GitHub Metrics
 
 <div align="center">
