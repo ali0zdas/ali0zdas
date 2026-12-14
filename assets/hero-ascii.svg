@@ -26,6 +26,17 @@
     <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
       <line x1="0" y1="0" x2="4" y2="0" stroke="#ffffff" stroke-opacity="0.015" stroke-width="1"/>
     </pattern>
+    <!-- Glow for ASCII block: blurred copy underneath, alpha gamma keeps halo tight so block pattern stays crisp -->
+    <filter id="asciiGlow" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="5.5" result="blur"/>
+      <feComponentTransfer in="blur" result="glow">
+        <feFuncA type="gamma" amplitude="1" exponent="2" offset="0"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="glow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
 
   <!-- Terminal Window Frame -->
@@ -63,7 +74,7 @@
   </g>
 
   <!-- ASCII Art Block: Ali Ozdas (Exact 67-char rows, left-anchored at x=194) -->
-  <g transform="translate(194, 132)" style="white-space: pre;" font-family="Consolas, 'Courier New', monospace" font-size="22" font-weight="700" fill="url(#asciiGrad)" text-anchor="start">
+  <g transform="translate(194, 132)" filter="url(#asciiGlow)" style="white-space: pre;" font-family="Consolas, 'Courier New', monospace" font-size="22" font-weight="700" fill="url(#asciiGrad)" text-anchor="start">
     <text x="0" y="0">&#160;█████╗&#160;&#160;██╗&#160;██╗&#160;&#160;&#160;&#160;&#160;&#160;&#160;██████╗&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;██╗&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
     <text x="0" y="22">██╔══██╗&#160;██║&#160;╚═╝&#160;&#160;&#160;&#160;&#160;&#160;██╔═══██╗&#160;███████╗&#160;&#160;&#160;&#160;&#160;&#160;██║&#160;&#160;█████╗&#160;&#160;███████╗</text>
     <text x="0" y="44">██║&#160;&#160;██║&#160;██║&#160;██╗&#160;&#160;&#160;&#160;&#160;&#160;██║&#160;&#160;&#160;██║&#160;╚══███╔╝&#160;&#160;██████║&#160;&#160;╚═══██╗&#160;██╔════╝</text>
