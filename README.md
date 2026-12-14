@@ -5,7 +5,7 @@
 <br/><br/>
 <!-- SOCIAL BADGES -->
 <p align="center">
-  <a href="https://github.com/ali0zdas" target="_blank">
+  <a href="https://aliozdas.is-a.dev/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://twitter.com/ali0zdas" target="_blank">
