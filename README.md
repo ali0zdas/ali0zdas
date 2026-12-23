@@ -19,7 +19,7 @@
 </div>
 
 ---
-
+<!--
 ### ⚡ Terminal // whoami
 
 <table width="100%">
@@ -45,6 +45,7 @@ ali@kali:~$ whoami
 </td>
 <td width="42%" valign="middle" align="center">
   <!-- Top Languages Donut -->
+  <!--
   <a href="https://github.com/ali0zdas">
     <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ali0zdas&layout=donut&theme=tokyonight&hide_border=true&size_weight=0.5&count_weight=0.5&cache_seconds=129600&v=2&title_color=61afef&text_color=abb2bf&bg_color=00000000" width="100%" alt="Top Languages" />
   </a>
@@ -52,7 +53,8 @@ ali@kali:~$ whoami
  </tr>
 </table>
 
----
+-->
+
 <!--
  ### 🛠️ Tech Stack & Ecosystem
 
@@ -69,7 +71,7 @@ ali@kali:~$ whoami
  
 ---  
 -->
-### 📊 GitHub Metrics
+### ⚡ GitHub Metrics
 
 <div align="center">
   <table border="0" style="border: none;">
