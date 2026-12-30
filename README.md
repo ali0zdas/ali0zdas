@@ -6,7 +6,7 @@
 <!-- SOCIAL BADGES -->
 <p align="center">
   <a href="https://aliozdas.is-a.dev/" target="_blank">
-    <img src="https://img.shields.io/badge/Website-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Website-111111?style=for-the-badge&logo=Airbrake&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://twitter.com/ali0zdas" target="_blank">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
