@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="390" viewBox="0 0 1200 390"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Ali Ozdas — ASCII Orbital Globe Hero</title>
+  <desc id="desc">Minimal dark editorial hero banner for Ali Ozdas with preserved 24px blueprint grid and an animated 3D ASCII wireframe globe with true depth-occluded orbital ring and satellite.</desc>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020408"/>
+      <stop offset="55%" stop-color="#000000"/>
+      <stop offset="100%" stop-color="#030712"/>
+    </linearGradient>
+
+    <radialGradient id="blueAura" cx="80.4%" cy="53%" r="38%">
+      <stop offset="0%" stop-color="#2a74ff" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#2a74ff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Invisible mask that cuts out ONLY the back orbit arc behind the planet (keeps 24px grid 100% transparent!) -->
+    <mask id="behindPlanetMask">
+      <rect x="0" y="0" width="1200" height="390" fill="#ffffff"/>
+      <circle cx="965" cy="208" r="130" fill="#000000"/>
+    </mask>
+
+    <radialGradient id="topGlow" cx="18%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#4c8eff" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#94b3d6" stroke-opacity="0.12" stroke-width="0.8"/>
+    </pattern>
+
+    <radialGradient id="gridMaskGrad" cx="56%" cy="46%" r="74%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="72%" stop-color="#ffffff" stop-opacity="0.76"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.40"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="1200" height="390" fill="url(#gridMaskGrad)"/>
+    </mask>
+
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4c8eff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#93c5fd" stop-opacity="0.065"/>
+      <stop offset="100%" stop-color="#4c8eff" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="dotGlow" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="asciiAura" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="1.1" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <linearGradient id="pillStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2a74ff" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#4c8eff" stop-opacity="0.95">
+        <animate attributeName="offset" values="0.1;0.9;0.1" dur="7s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#2a74ff" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <clipPath id="cardClip">
+      <rect width="1200" height="390" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="390" fill="url(#bgGrad)"/>
+    <rect width="1200" height="390" fill="url(#grid)" mask="url(#gridMask)"/>
+    <rect width="1200" height="390" fill="url(#blueAura)">
+      <animate attributeName="opacity" values="0.72;1;0.72" dur="7.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect width="1200" height="390" fill="url(#topGlow)"/>
+
+    <g transform="rotate(-16 600 195)">
+      <rect x="-360" y="-220" width="260" height="860" fill="url(#sweepGrad)">
+        <animate attributeName="x" values="-360;1360;-360" dur="13s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- 1. BACK ORBIT ARC (masked invisibly behind the planet rim; 24px grid shines seamlessly through!) -->
+    <g id="orbit-back" transform="rotate(-18 965 208)">
+      <path d="M 1143 208 A 178 42 0 1 0 787 208" fill="none" stroke="#2a74ff" stroke-opacity="0.24" stroke-width="1.2" stroke-dasharray="4 5" mask="url(#behindPlanetMask)">
+        <animate attributeName="stroke-dashoffset" values="0;36" dur="6s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- 2. ASCII WIREFRAME & SHADED GLOBE (no opaque sticker circle; sits natively on the blueprint grid) -->
+    <g id="ascii-globe" filter="url(#asciiAura)"
+       font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+       font-size="12.5" font-weight="600" text-anchor="middle">
+      <g>
+        <animate attributeName="opacity" values="0.72;1;0.82;0.72" dur="4.55s" begin="0.14s" repeatCount="indefinite"/>
+        <text x="919.0" y="88.0" fill="#93c5fd" fill-opacity="0.90">•</text><text x="928.2" y="88.0" fill="#93c5fd" fill-opacity="0.90">•</text><text x="937.4" y="88.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="946.6" y="88.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="955.8" y="88.0" fill="#dbeafe" fill-opacity="0.92">+</text><text x="965.0" y="88.0" fill="#4c8eff" fill-opacity="0.82">=</text><text x="974.2" y="88.0" fill="#4c8eff" fill-opacity="0.75">+</text><text x="983.4" y="88.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="992.6" y="88.0" fill="#4c8eff" fill-opacity="0.82">:</text><text x="1001.8" y="88.0" fill="#93c5fd" fill-opacity="0.90">•</text><text x="1011.0" y="88.0" fill="#93c5fd" fill-opacity="0.90">·</text>
+      </g>
+      <g>
+        <animate attributeName="opacity" values="0.72;1;0.82;0.72" dur="4.90s" begin="0.28s" repeatCount="indefinite"/>
+        <text x="891.4" y="103.0" fill="#93c5fd" fill-opacity="0.90">•</text><text x="900.6" y="103.0" fill="#4c8eff" fill-opacity="0.82">=</text><text x="909.8" y="103.0" fill="#4c8eff" fill-opacity="0.82">|</text><text x="919.0" y="103.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="928.2" y="103.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="937.4" y="103.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="946.6" y="103.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="955.8" y="103.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="965.0" y="103.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="974.2" y="103.0" fill="#dbeafe" fill-opacity="0.92">+</text><text x="983.4" y="103.0" fill="#dbeafe" fill-opacity="0.92">+</text><text x="992.6" y="103.0" fill="#4c8eff" fill-opacity="0.75">+</text><text x="1001.8" y="103.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="1011.0" y="103.0" fill="#4c8eff" fill-opacity="0.82">:</text><text x="1020.2" y="103.0" fill="#4c8eff" fill-opacity="0.75">-</text><text x="1029.4" y="103.0" fill="#4c8eff" fill-opacity="0.82">-</text><text x="1038.6" y="103.0" fill="#4c8eff" fill-opacity="0.65">·</text>
+      </g>
+      <g>
+        <animate attributeName="opacity" values="0.72;1;0.82;0.72" dur="5.25s" begin="0.42s" repeatCount="indefinite"/>
+        <text x="873.0" y="118.0" fill="#93c5fd" fill-opacity="0.90">•</text><text x="882.2" y="118.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="891.4" y="118.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="900.6" y="118.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="909.8" y="118.0" fill="#4c8eff" fill-opacity="0.82">=</text><text x="919.0" y="118.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="928.2" y="118.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="937.4" y="118.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="946.6" y="118.0" fill="#4c8eff" fill-opacity="0.82">|</text><text x="955.8" y="118.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="965.0" y="118.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="974.2" y="118.0" fill="#4c8eff" fill-opacity="0.82">|</text><text x="983.4" y="118.0" fill="#dbeafe" fill-opacity="0.92">+</text><text x="992.6" y="118.0" fill="#4c8eff" fill-opacity="0.75">+</text><text x="1001.8" y="118.0" fill="#4c8eff" fill-opacity="0.82">|</text><text x="1011.0" y="118.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="1020.2" y="118.0" fill="#4c8eff" fill-opacity="0.82">-</text><text x="1029.4" y="118.0" fill="#4c8eff" fill-opacity="0.75">-</text><text x="1038.6" y="118.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="1047.8" y="118.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="1057.0" y="118.0" fill="#4c8eff" fill-opacity="0.65">·</text>
+      </g>
+      <g>
+        <animate attributeName="opacity" values="0.72;1;0.82;0.72" dur="5.60s" begin="0.56s" repeatCount="indefinite"/>
+        <text x="863.8" y="133.0" fill="#93c5fd" fill-opacity="0.90">•</text><text x="873.0" y="133.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="882.2" y="133.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="891.4" y="133.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="900.6" y="133.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="909.8" y="133.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="919.0" y="133.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="928.2" y="133.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="937.4" y="133.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="946.6" y="133.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="955.8" y="133.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="965.0" y="133.0" fill="#4c8eff" fill-opacity="0.82">=</text><text x="974.2" y="133.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="983.4" y="133.0" fill="#dbeafe" fill-opacity="0.92">+</text><text x="992.6" y="133.0" fill="#dbeafe" fill-opacity="0.92">+</text><text x="1001.8" y="133.0" fill="#4c8eff" fill-opacity="0.75">+</text><text x="1011.0" y="133.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="1020.2" y="133.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="1029.4" y="133.0" fill="#4c8eff" fill-opacity="0.75">-</text><text x="1038.6" y="133.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="1047.8" y="133.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="1057.0" y="133.0" fill="#2a74ff" fill-opacity="0.50">.</text><text x="1066.2" y="133.0" fill="#4c8eff" fill-opacity="0.65">·</text>
+      </g>
+      <g>
+        <animate attributeName="opacity" values="0.72;1;0.82;0.72" dur="4.20s" begin="0.70s" repeatCount="indefinite"/>
+        <text x="854.6" y="148.0" fill="#93c5fd" fill-opacity="0.90">•</text><text x="863.8" y="148.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="873.0" y="148.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="882.2" y="148.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="891.4" y="148.0" fill="#4c8eff" fill-opacity="0.82">|</text><text x="900.6" y="148.0" fill="#dbeafe" fill-opacity="0.92">%</text><text x="909.8" y="148.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="919.0" y="148.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="928.2" y="148.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="937.4" y="148.0" fill="#4c8eff" fill-opacity="0.82">|</text><text x="946.6" y="148.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="955.8" y="148.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="965.0" y="148.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="974.2" y="148.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="983.4" y="148.0" fill="#dbeafe" fill-opacity="0.92">+</text><text x="992.6" y="148.0" fill="#dbeafe" fill-opacity="0.92">+</text><text x="1001.8" y="148.0" fill="#4c8eff" fill-opacity="0.75">+</text><text x="1011.0" y="148.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="1020.2" y="148.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="1029.4" y="148.0" fill="#4c8eff" fill-opacity="0.75">-</text><text x="1038.6" y="148.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="1047.8" y="148.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="1057.0" y="148.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="1066.2" y="148.0" fill="#2a74ff" fill-opacity="0.50">.</text><text x="1075.4" y="148.0" fill="#4c8eff" fill-opacity="0.65">·</text>
+      </g>
+      <g>
+        <animate attributeName="opacity" values="0.72;1;0.82;0.72" dur="4.55s" begin="0.84s" repeatCount="indefinite"/>
+        <text x="845.4" y="163.0" fill="#93c5fd" fill-opacity="0.90">•</text><text x="854.6" y="163.0" fill="#4c8eff" fill-opacity="0.82">=</text><text x="863.8" y="163.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="873.0" y="163.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="882.2" y="163.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="891.4" y="163.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="900.6" y="163.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="909.8" y="163.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="919.0" y="163.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="928.2" y="163.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="937.4" y="163.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="946.6" y="163.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="955.8" y="163.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="965.0" y="163.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="974.2" y="163.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="983.4" y="163.0" fill="#4c8eff" fill-opacity="0.82">|</text><text x="992.6" y="163.0" fill="#4c8eff" fill-opacity="0.75">+</text><text x="1001.8" y="163.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="1011.0" y="163.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="1020.2" y="163.0" fill="#4c8eff" fill-opacity="0.75">-</text><text x="1029.4" y="163.0" fill="#4c8eff" fill-opacity="0.82">:</text><text x="1038.6" y="163.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="1047.8" y="163.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="1057.0" y="163.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="1066.2" y="163.0" fill="#2a74ff" fill-opacity="0.50">.</text><text x="1075.4" y="163.0" fill="#2a74ff" fill-opacity="0.55">-</text><text x="1084.6" y="163.0" fill="#4c8eff" fill-opacity="0.65">·</text>
+      </g>
+      <g>
+        <animate attributeName="opacity" values="0.72;1;0.82;0.72" dur="4.90s" begin="0.98s" repeatCount="indefinite"/>
+        <text x="845.4" y="178.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="854.6" y="178.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="863.8" y="178.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="873.0" y="178.0" fill="#4c8eff" fill-opacity="0.82">=</text><text x="882.2" y="178.0" fill="#4c8eff" fill-opacity="0.82">=</text><text x="891.4" y="178.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="900.6" y="178.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="909.8" y="178.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="919.0" y="178.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="928.2" y="178.0" fill="#4c8eff" fill-opacity="0.82">|</text><text x="937.4" y="178.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="946.6" y="178.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="955.8" y="178.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="965.0" y="178.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="974.2" y="178.0" fill="#dbeafe" fill-opacity="0.92">+</text><text x="983.4" y="178.0" fill="#4c8eff" fill-opacity="0.82">|</text><text x="992.6" y="178.0" fill="#4c8eff" fill-opacity="0.75">+</text><text x="1001.8" y="178.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="1011.0" y="178.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="1020.2" y="178.0" fill="#4c8eff" fill-opacity="0.75">-</text><text x="1029.4" y="178.0" fill="#4c8eff" fill-opacity="0.75">-</text><text x="1038.6" y="178.0" fill="#4c8eff" fill-opacity="0.82">:</text><text x="1047.8" y="178.0" fill="#4c8eff" fill-opacity="0.82">-</text><text x="1057.0" y="178.0" fill="#2a74ff" fill-opacity="0.55">-</text><text x="1066.2" y="178.0" fill="#2a74ff" fill-opacity="0.50">.</text><text x="1075.4" y="178.0" fill="#475569" fill-opacity="0.32">.</text><text x="1084.6" y="178.0" fill="#475569" fill-opacity="0.32">.</text>
+      </g>
+      <g>
+        <animate attributeName="opacity" values="0.72;1;0.82;0.72" dur="5.25s" begin="1.12s" repeatCount="indefinite"/>
+        <text x="836.2" y="193.0" fill="#93c5fd" fill-opacity="0.90">•</text><text x="845.4" y="193.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="854.6" y="193.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="863.8" y="193.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="873.0" y="193.0" fill="#4c8eff" fill-opacity="0.82">|</text><text x="882.2" y="193.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="891.4" y="193.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="900.6" y="193.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="909.8" y="193.0" fill="#dbeafe" fill-opacity="0.92">#</text><text x="919.0" y="193.0" fill="#4c8eff" fill-opacity="0.82">=</text><text x="928.2" y="193.0" fill="#4c8eff" fill-opacity="0.82">=</text><text x="937.4" y="193.0" fill="#4c8eff" fill-opacity="0.82">=</text><text x="946.6" y="193.0" fill="#4c8eff" fill-opacity="0.82">=</text><text x="955.8" y="193.0" fill="#4c8eff" fill-opacity="0.82">=</text><text x="965.0" y="193.0" fill="#4c8eff" fill-opacity="0.82">=</text><text x="974.2" y="193.0" fill="#4c8eff" fill-opacity="0.82">=</text><text x="983.4" y="193.0" fill="#dbeafe" fill-opacity="0.96">+</text><text x="992.6" y="193.0" fill="#4c8eff" fill-opacity="0.82">-</text><text x="1001.8" y="193.0" fill="#4c8eff" fill-opacity="0.82">-</text><text x="1011.0" y="193.0" fill="#4c8eff" fill-opacity="0.82">-</text><text x="1020.2" y="193.0" fill="#4c8eff" fill-opacity="0.75">-</text><text x="1029.4" y="193.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="1038.6" y="193.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="1047.8" y="193.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="1057.0" y="193.0" fill="#2a74ff" fill-opacity="0.50">.</text><text x="1066.2" y="193.0" fill="#475569" fill-opacity="0.32">.</text><text x="1075.4" y="193.0" fill="#475569" fill-opacity="0.32">.</text><text x="1084.6" y="193.0" fill="#2a74ff" fill-opacity="0.55">:</text><text x="1093.8" y="193.0" fill="#4c8eff" fill-opacity="0.65">·</text>
+      </g>
+      <g>
+        <animate attributeName="opacity" values="0.72;1;0.82;0.72" dur="5.60s" begin="1.26s" repeatCount="indefinite"/>
+        <text x="836.2" y="208.0" fill="#93c5fd" fill-opacity="0.90">•</text><text x="845.4" y="208.0" fill="#dbeafe" fill-opacity="0.92">+</text><text x="854.6" y="208.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="863.8" y="208.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="873.0" y="208.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="882.2" y="208.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="891.4" y="208.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="900.6" y="208.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="909.8" y="208.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="919.0" y="208.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="928.2" y="208.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="937.4" y="208.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="946.6" y="208.0" fill="#dbeafe" fill-opacity="0.92">+</text><text x="955.8" y="208.0" fill="#dbeafe" fill-opacity="0.92">+</text><text x="965.0" y="208.0" fill="#4c8eff" fill-opacity="0.75">+</text><text x="974.2" y="208.0" fill="#4c8eff" fill-opacity="0.75">+</text><text x="983.4" y="208.0" fill="#4c8eff" fill-opacity="0.82">:</text><text x="992.6" y="208.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="1001.8" y="208.0" fill="#4c8eff" fill-opacity="0.75">-</text><text x="1011.0" y="208.0" fill="#4c8eff" fill-opacity="0.75">-</text><text x="1020.2" y="208.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="1029.4" y="208.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="1038.6" y="208.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="1047.8" y="208.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="1057.0" y="208.0" fill="#2a74ff" fill-opacity="0.50">.</text><text x="1066.2" y="208.0" fill="#475569" fill-opacity="0.32">.</text><text x="1075.4" y="208.0" fill="#475569" fill-opacity="0.32">.</text><text x="1084.6" y="208.0" fill="#475569" fill-opacity="0.32">.</text><text x="1093.8" y="208.0" fill="#4c8eff" fill-opacity="0.65">·</text>
+      </g>
+      <g>
+        <animate attributeName="opacity" values="0.72;1;0.82;0.72" dur="4.20s" begin="1.40s" repeatCount="indefinite"/>
+        <text x="836.2" y="223.0" fill="#93c5fd" fill-opacity="0.90">•</text><text x="845.4" y="223.0" fill="#4c8eff" fill-opacity="0.75">+</text><text x="854.6" y="223.0" fill="#dbeafe" fill-opacity="0.92">+</text><text x="863.8" y="223.0" fill="#4c8eff" fill-opacity="0.82">|</text><text x="873.0" y="223.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="882.2" y="223.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="891.4" y="223.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="900.6" y="223.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="909.8" y="223.0" fill="#dbeafe" fill-opacity="0.92">*</text><text x="919.0" y="223.0" fill="#4c8eff" fill-opacity="0.82">|</text><text x="928.2" y="223.0" fill="#dbeafe" fill-opacity="0.92">+</text><text x="937.4" y="223.0" fill="#dbeafe" fill-opacity="0.92">+</text><text x="946.6" y="223.0" fill="#4c8eff" fill-opacity="0.75">+</text><text x="955.8" y="223.0" fill="#4c8eff" fill-opacity="0.75">+</text><text x="965.0" y="223.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="974.2" y="223.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="983.4" y="223.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="992.6" y="223.0" fill="#4c8eff" fill-opacity="0.75">-</text><text x="1001.8" y="223.0" fill="#4c8eff" fill-opacity="0.75">-</text><text x="1011.0" y="223.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="1020.2" y="223.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="1029.4" y="223.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="1038.6" y="223.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="1047.8" y="223.0" fill="#2a74ff" fill-opacity="0.55">:</text><text x="1057.0" y="223.0" fill="#475569" fill-opacity="0.32">.</text><text x="1066.2" y="223.0" fill="#475569" fill-opacity="0.32">.</text><text x="1075.4" y="223.0" fill="#475569" fill-opacity="0.32">.</text><text x="1084.6" y="223.0" fill="#475569" fill-opacity="0.32">.</text><text x="1093.8" y="223.0" fill="#4c8eff" fill-opacity="0.65">·</text>
+      </g>
+      <g>
+        <animate attributeName="opacity" values="0.72;1;0.82;0.72" dur="4.55s" begin="1.54s" repeatCount="indefinite"/>
+        <text x="845.4" y="238.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="854.6" y="238.0" fill="#4c8eff" fill-opacity="0.82">=</text><text x="863.8" y="238.0" fill="#4c8eff" fill-opacity="0.82">|</text><text x="873.0" y="238.0" fill="#dbeafe" fill-opacity="0.92">+</text><text x="882.2" y="238.0" fill="#dbeafe" fill-opacity="0.92">+</text><text x="891.4" y="238.0" fill="#dbeafe" fill-opacity="0.92">+</text><text x="900.6" y="238.0" fill="#dbeafe" fill-opacity="0.92">+</text><text x="909.8" y="238.0" fill="#dbeafe" fill-opacity="0.92">+</text><text x="919.0" y="238.0" fill="#4c8eff" fill-opacity="0.82">|</text><text x="928.2" y="238.0" fill="#4c8eff" fill-opacity="0.75">+</text><text x="937.4" y="238.0" fill="#4c8eff" fill-opacity="0.75">+</text><text x="946.6" y="238.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="955.8" y="238.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="965.0" y="238.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="974.2" y="238.0" fill="#4c8eff" fill-opacity="0.75">-</text><text x="983.4" y="238.0" fill="#4c8eff" fill-opacity="0.75">-</text><text x="992.6" y="238.0" fill="#4c8eff" fill-opacity="0.75">-</text><text x="1001.8" y="238.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="1011.0" y="238.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="1020.2" y="238.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="1029.4" y="238.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="1038.6" y="238.0" fill="#2a74ff" fill-opacity="0.50">.</text><text x="1047.8" y="238.0" fill="#2a74ff" fill-opacity="0.55">:</text><text x="1057.0" y="238.0" fill="#475569" fill-opacity="0.32">.</text><text x="1066.2" y="238.0" fill="#475569" fill-opacity="0.32">.</text><text x="1075.4" y="238.0" fill="#2a74ff" fill-opacity="0.55">-</text><text x="1084.6" y="238.0" fill="#475569" fill-opacity="0.32">.</text>
+      </g>
+      <g>
+        <animate attributeName="opacity" values="0.72;1;0.82;0.72" dur="4.90s" begin="1.68s" repeatCount="indefinite"/>
+        <text x="845.4" y="253.0" fill="#93c5fd" fill-opacity="0.90">•</text><text x="854.6" y="253.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="863.8" y="253.0" fill="#4c8eff" fill-opacity="0.82">:</text><text x="873.0" y="253.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="882.2" y="253.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="891.4" y="253.0" fill="#4c8eff" fill-opacity="0.82">=</text><text x="900.6" y="253.0" fill="#4c8eff" fill-opacity="0.82">=</text><text x="909.8" y="253.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="919.0" y="253.0" fill="#4c8eff" fill-opacity="0.82">:</text><text x="928.2" y="253.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="937.4" y="253.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="946.6" y="253.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="955.8" y="253.0" fill="#4c8eff" fill-opacity="0.75">-</text><text x="965.0" y="253.0" fill="#4c8eff" fill-opacity="0.75">-</text><text x="974.2" y="253.0" fill="#4c8eff" fill-opacity="0.75">-</text><text x="983.4" y="253.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="992.6" y="253.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="1001.8" y="253.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="1011.0" y="253.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="1020.2" y="253.0" fill="#2a74ff" fill-opacity="0.50">.</text><text x="1029.4" y="253.0" fill="#2a74ff" fill-opacity="0.55">-</text><text x="1038.6" y="253.0" fill="#2a74ff" fill-opacity="0.55">-</text><text x="1047.8" y="253.0" fill="#2a74ff" fill-opacity="0.55">:</text><text x="1057.0" y="253.0" fill="#475569" fill-opacity="0.32">.</text><text x="1066.2" y="253.0" fill="#475569" fill-opacity="0.32">.</text><text x="1075.4" y="253.0" fill="#475569" fill-opacity="0.32">.</text><text x="1084.6" y="253.0" fill="#4c8eff" fill-opacity="0.65">·</text>
+      </g>
+      <g>
+        <animate attributeName="opacity" values="0.72;1;0.82;0.72" dur="5.25s" begin="1.82s" repeatCount="indefinite"/>
+        <text x="854.6" y="268.0" fill="#93c5fd" fill-opacity="0.90">·</text><text x="863.8" y="268.0" fill="#4c8eff" fill-opacity="0.75">-</text><text x="873.0" y="268.0" fill="#4c8eff" fill-opacity="0.75">-</text><text x="882.2" y="268.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="891.4" y="268.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="900.6" y="268.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="909.8" y="268.0" fill="#4c8eff" fill-opacity="0.75">=</text><text x="919.0" y="268.0" fill="#4c8eff" fill-opacity="0.82">:</text><text x="928.2" y="268.0" fill="#4c8eff" fill-opacity="0.75">-</text><text x="937.4" y="268.0" fill="#4c8eff" fill-opacity="0.75">-</text><text x="946.6" y="268.0" fill="#4c8eff" fill-opacity="0.75">-</text><text x="955.8" y="268.0" fill="#2a74ff" fill-opacity="0.50">-</text><text x="965.0" y="268.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="974.2" y="268.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="983.4" y="268.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="992.6" y="268.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="1001.8" y="268.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="1011.0" y="268.0" fill="#2a74ff" fill-opacity="0.50">.</text><text x="1020.2" y="268.0" fill="#2a74ff" fill-opacity="0.50">.</text><text x="1029.4" y="268.0" fill="#475569" fill-opacity="0.32">.</text><text x="1038.6" y="268.0" fill="#475569" fill-opacity="0.32">.</text><text x="1047.8" y="268.0" fill="#2a74ff" fill-opacity="0.55">:</text><text x="1057.0" y="268.0" fill="#475569" fill-opacity="0.32">.</text><text x="1066.2" y="268.0" fill="#475569" fill-opacity="0.32">.</text><text x="1075.4" y="268.0" fill="#4c8eff" fill-opacity="0.65">·</text>
+      </g>
+      <g>
+        <animate attributeName="opacity" values="0.72;1;0.82;0.72" dur="5.60s" begin="1.96s" repeatCount="indefinite"/>
+        <text x="863.8" y="283.0" fill="#4c8eff" fill-opacity="0.65">·</text><text x="873.0" y="283.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="882.2" y="283.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="891.4" y="283.0" fill="#2a74ff" fill-opacity="0.50">-</text><text x="900.6" y="283.0" fill="#4c8eff" fill-opacity="0.75">-</text><text x="909.8" y="283.0" fill="#2a74ff" fill-opacity="0.50">-</text><text x="919.0" y="283.0" fill="#4c8eff" fill-opacity="0.82">:</text><text x="928.2" y="283.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="937.4" y="283.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="946.6" y="283.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="955.8" y="283.0" fill="#2a74ff" fill-opacity="0.50">:</text><text x="965.0" y="283.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="974.2" y="283.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="983.4" y="283.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="992.6" y="283.0" fill="#2a74ff" fill-opacity="0.50">.</text><text x="1001.8" y="283.0" fill="#2a74ff" fill-opacity="0.50">.</text><text x="1011.0" y="283.0" fill="#475569" fill-opacity="0.32">.</text><text x="1020.2" y="283.0" fill="#475569" fill-opacity="0.32">.</text><text x="1029.4" y="283.0" fill="#475569" fill-opacity="0.32">.</text><text x="1038.6" y="283.0" fill="#475569" fill-opacity="0.32">.</text><text x="1047.8" y="283.0" fill="#2a74ff" fill-opacity="0.55">:</text><text x="1057.0" y="283.0" fill="#475569" fill-opacity="0.32">.</text><text x="1066.2" y="283.0" fill="#4c8eff" fill-opacity="0.65">·</text>
+      </g>
+      <g>
+        <animate attributeName="opacity" values="0.72;1;0.82;0.72" dur="4.20s" begin="2.10s" repeatCount="indefinite"/>
+        <text x="873.0" y="298.0" fill="#4c8eff" fill-opacity="0.65">·</text><text x="882.2" y="298.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="891.4" y="298.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="900.6" y="298.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="909.8" y="298.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="919.0" y="298.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="928.2" y="298.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="937.4" y="298.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="946.6" y="298.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="955.8" y="298.0" fill="#2a74ff" fill-opacity="0.50">·</text><text x="965.0" y="298.0" fill="#2a74ff" fill-opacity="0.50">.</text><text x="974.2" y="298.0" fill="#2a74ff" fill-opacity="0.50">.</text><text x="983.4" y="298.0" fill="#475569" fill-opacity="0.32">.</text><text x="992.6" y="298.0" fill="#475569" fill-opacity="0.32">.</text><text x="1001.8" y="298.0" fill="#475569" fill-opacity="0.32">.</text><text x="1011.0" y="298.0" fill="#475569" fill-opacity="0.32">.</text><text x="1020.2" y="298.0" fill="#475569" fill-opacity="0.32">.</text><text x="1029.4" y="298.0" fill="#475569" fill-opacity="0.32">.</text><text x="1038.6" y="298.0" fill="#475569" fill-opacity="0.32">.</text><text x="1047.8" y="298.0" fill="#475569" fill-opacity="0.32">.</text><text x="1057.0" y="298.0" fill="#4c8eff" fill-opacity="0.65">·</text>
+      </g>
+      <g>
+        <animate attributeName="opacity" values="0.72;1;0.82;0.72" dur="4.55s" begin="2.24s" repeatCount="indefinite"/>
+        <text x="891.4" y="313.0" fill="#4c8eff" fill-opacity="0.65">·</text><text x="900.6" y="313.0" fill="#2a74ff" fill-opacity="0.50">.</text><text x="909.8" y="313.0" fill="#2a74ff" fill-opacity="0.50">.</text><text x="919.0" y="313.0" fill="#2a74ff" fill-opacity="0.50">.</text><text x="928.2" y="313.0" fill="#dbeafe" fill-opacity="0.96">+</text><text x="937.4" y="313.0" fill="#2a74ff" fill-opacity="0.55">-</text><text x="946.6" y="313.0" fill="#2a74ff" fill-opacity="0.55">-</text><text x="955.8" y="313.0" fill="#2a74ff" fill-opacity="0.55">-</text><text x="965.0" y="313.0" fill="#475569" fill-opacity="0.32">.</text><text x="974.2" y="313.0" fill="#2a74ff" fill-opacity="0.55">-</text><text x="983.4" y="313.0" fill="#dbeafe" fill-opacity="0.96">+</text><text x="992.6" y="313.0" fill="#2a74ff" fill-opacity="0.55">-</text><text x="1001.8" y="313.0" fill="#2a74ff" fill-opacity="0.55">-</text><text x="1011.0" y="313.0" fill="#475569" fill-opacity="0.32">.</text><text x="1020.2" y="313.0" fill="#475569" fill-opacity="0.32">.</text><text x="1029.4" y="313.0" fill="#475569" fill-opacity="0.32">.</text><text x="1038.6" y="313.0" fill="#4c8eff" fill-opacity="0.65">·</text>
+      </g>
+      <g>
+        <animate attributeName="opacity" values="0.72;1;0.82;0.72" dur="4.90s" begin="2.38s" repeatCount="indefinite"/>
+        <text x="919.0" y="328.0" fill="#4c8eff" fill-opacity="0.65">·</text><text x="928.2" y="328.0" fill="#4c8eff" fill-opacity="0.65">·</text><text x="937.4" y="328.0" fill="#475569" fill-opacity="0.32">.</text><text x="946.6" y="328.0" fill="#475569" fill-opacity="0.32">.</text><text x="955.8" y="328.0" fill="#475569" fill-opacity="0.32">.</text><text x="965.0" y="328.0" fill="#475569" fill-opacity="0.32">.</text><text x="974.2" y="328.0" fill="#475569" fill-opacity="0.32">.</text><text x="983.4" y="328.0" fill="#2a74ff" fill-opacity="0.55">:</text><text x="992.6" y="328.0" fill="#475569" fill-opacity="0.32">.</text><text x="1001.8" y="328.0" fill="#4c8eff" fill-opacity="0.65">·</text><text x="1011.0" y="328.0" fill="#4c8eff" fill-opacity="0.65">·</text>
+      </g>
+    </g>
+
+    <!-- 3. FRONT ORBIT ARC + SINGLE SATELLITE (fades precisely behind planet rim t=0.621..0.879) -->
+    <g id="orbit-front" transform="rotate(-18 965 208)">
+      <path d="M 787 208 A 178 42 0 1 0 1143 208" fill="none" stroke="#4c8eff" stroke-opacity="0.46" stroke-width="1.25" stroke-dasharray="4 5">
+        <animate attributeName="stroke-dashoffset" values="0;36" dur="6s" repeatCount="indefinite"/>
+      </path>
+      <circle r="3.7" fill="#dbeafe" filter="url(#dotGlow)">
+        <animateMotion dur="9s" repeatCount="indefinite" path="M 787 208 A 178 42 0 1 0 1143 208 A 178 42 0 1 0 787 208"/>
+        <animate attributeName="opacity"
+                 values="1;1;0;0;1;1"
+                 keyTimes="0;0.572;0.582;0.918;0.928;1"
+                 dur="9s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Top-right username indicator -->
+    <g transform="translate(1132, 46)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" fill="#c9d5e3" opacity="0.92" text-anchor="end">
+      <circle cx="-86" cy="-4.5" r="3.5" fill="#56d364">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="-86" cy="-4.5" r="3.5" fill="none" stroke="#56d364" stroke-width="1">
+        <animate attributeName="r" values="3.5;9.5;3.5" dur="2.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;0;0.65" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="0" y="0" letter-spacing="0.4">ali0zdas</text>
+    </g>
+
+    <!-- Eyebrow Pill -->
+    <g transform="translate(68, 40)">
+      <rect width="516" height="40" rx="20" fill="#060c18" fill-opacity="0.86" stroke="url(#pillStroke)" stroke-width="1.2"/>
+      <text x="22" y="25" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="500" letter-spacing="1.25" fill="#4c8eff">// COMPUTER ENGINEER &#183; FULL-STACK SYSTEMS &#183; APPLIED AI</text>
+    </g>
+
+    <!-- Hero Title: Ali Ozdas. -->
+    <text x="64" y="168"
+          font-family="'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif"
+          font-size="94" font-weight="700" letter-spacing="-3.5" fill="#f0f6fc">Ali Ozdas<tspan fill="#2a74ff" filter="url(#dotGlow)">.<animate attributeName="opacity" values="1;0.6;1" dur="3.4s" repeatCount="indefinite"/></tspan></text>
+
+    <!-- Description -->
+    <g font-family="'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="21.5" font-weight="400" fill="#c9d5e3" letter-spacing="-0.15">
+      <text x="68" y="218">Designing autonomous agentic workflows, distributed backends,</text>
+      <text x="68" y="248">and open-source developer tooling &#8212; where low-level systems</text>
+      <text x="68" y="278">engineering meets applied AI.</text>
+    </g>
+
+    <!-- Signature Quote -->
+    <g transform="translate(68, 316)">
+      <rect x="0" y="0" width="3" height="28" rx="1.5" fill="#2a74ff">
+        <animate attributeName="opacity" values="1;0.45;1" dur="3.2s" repeatCount="indefinite"/>
+      </rect>
+      <text x="18" y="20"
+            font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+            font-size="16.5" fill="#93a4b8" letter-spacing="0.1">"Reality is an illusion, perception is everything."</text>
+    </g>
+
+    <line x1="68" y1="364" x2="1132" y2="364" stroke="#94b3d6" stroke-opacity="0.12" stroke-width="1"/>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="388.5" rx="17.5" fill="none" stroke="#94b3d6" stroke-opacity="0.24" stroke-width="1.5"/>
+</svg>

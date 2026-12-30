@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- HEADER BANNER: Custom ASCII Terminal SVG -->
-<img src="./assets/hero-ascii.svg" width="100%" alt="Ali Ozdas — Computer Engineer | Full-Stack Systems | Applied AI | Open-Source First" />
+<!-- HEADER BANNER: ASCII Orbital Globe SVG -->
+<img src="./assets/hero-orbital-globe.svg" width="100%" alt="Ali Ozdas — Computer Engineer | Full-Stack Systems | Applied AI" />
 <br/><br/>
 <!-- SOCIAL BADGES -->
 <p align="center">
