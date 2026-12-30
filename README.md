@@ -6,7 +6,7 @@
 <!-- SOCIAL BADGES -->
 <p align="center">
   <a href="https://aliozdas.is-a.dev/" target="_blank">
-    <img src="https://img.shields.io/badge/Website-111111?style=for-the-badge&logo=Airbrake&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Website-111111?style=for-the-badge&logo=Airbrake&logoColor=white" alt="Website" />
   </a>
   <a href="https://twitter.com/ali0zdas" target="_blank">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
@@ -37,50 +37,19 @@ ali@kali:~$ whoami
 > Status:       "Reality is an illusion, perception is everything."
 
 
-
 ```
-
-
-
-</td>
-<td width="42%" valign="middle" align="center">
-  <!-- Top Languages Donut -->
-  <!--
-  <a href="https://github.com/ali0zdas">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ali0zdas&layout=donut&theme=tokyonight&hide_border=true&size_weight=0.5&count_weight=0.5&cache_seconds=129600&v=2&title_color=61afef&text_color=abb2bf&bg_color=00000000" width="100%" alt="Top Languages" />
-  </a>
-</td>
- </tr>
-</table>
-
 -->
 
-<!--
- ### 🛠️ Tech Stack & Ecosystem
-
-<div align="center">
-
-
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=typescript,javascript,react,nextjs,tailwind,nodejs,express,python,go,postgres,mongodb,redis,docker,git,linux,postman&perline=8&theme=dark" alt="Tech Stack" />
-  </a>
-</p>
-
-</div>
- 
----  
--->
 ### ⚡ GitHub Metrics
 
 <div align="center">
   <table border="0" style="border: none;">
     <tr>
-      <!-- Sol Taraf: Streak Stats (19 Günlük Seri) -->
+      <!-- Sol Taraf: Streak Stats (.. Günlük Seri) -->
       <td width="50%" align="center" valign="middle">
         <img src="https://streak-stats.demolab.com?user=ali0zdas&theme=tokyonight&hide_border=true&stroke=61afef&background=00000000&ring=61afef&fire=e06c75&currStreakLabel=61afef&v=6" width="100%" alt="Streak Stats" />
       </td>
-      <!-- Sağ Taraf: All-Time Stats (304 Contributions) -->
+      <!-- Sağ Taraf: All-Time Stats (... Contributions) -->
       <td width="50%" align="center" valign="middle">
         <img src="https://github-stats-extended.vercel.app/api?username=ali0zdas&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&hide=issues,prs,contribs&include_all_commits=true&count_private=true&show=contributions&title_color=61afef&text_color=abb2bf&icon_color=e5c07b&bg_color=00000000&v=6" width="100%" alt="GitHub Stats" />
       </td>
